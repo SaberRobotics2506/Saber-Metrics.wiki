@@ -1,8 +1,10 @@
 # Welcome FIRST Teams!
 
-Welcome to the **FRC-Scouting** wiki! This wiki contains documentation as well as example code-snippets to help you setup **FRC-Scouting** for your team's own needs. Although the **FRC-Scouting** project was specifically designed for 2022's game, feel free to fork this repository and make any changes you may need for competition!
+Welcome to the **FRC-Scouting** wiki! This repository is ran by Saber Robotics (FIRST Robotics Team 2506) for use amongst our fellow teams.
 
 ### About this project
+
+This wiki contains documentation as well as example code-snippets to help you setup **FRC-Scouting** for your team's own needs. Although the **FRC-Scouting** project was specifically designed for 2022's game, feel free to fork this repository and make any changes you may need for competition!
 
 ### What this wiki contains
 
