@@ -6,5 +6,5 @@ Welcome to the **FRC-Scouting** wiki! This wiki contains documentation as well a
 
 ### What this wiki contains
 
-### d
+### Before we go...
 
