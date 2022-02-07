@@ -1,6 +1,6 @@
 # Welcome FIRST Teams!
 
-Welcome to the **FRC-Scouting** wiki! This repository is ran by Saber Robotics (FIRST Robotics Team 2506) for use amongst our fellow teams.
+Welcome to the **FRC-Scouting** wiki! This repository is ran by Saber Robotics (FIRST Robotics Team 2506) for use amongst our fellow teams. Feel free to use our project in any way you need. We hope you do well at competition! :)
 
 ### About this project
 
