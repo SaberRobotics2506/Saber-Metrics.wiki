@@ -1,6 +1,6 @@
 # Welcome FIRST Teams!
 
-Welcome to the **Saber-Metrics** wiki! This repository is ran by me (IBXCODECAT) from Saber Robotics (FIRST Robotics Team 2506) for use among our fellow teams. This repository was designed for 2022's game, **Rapid React**, but can easily be modified to fit any games' scouting needs. Feel free to use this project in any way you need and we we wish you well at competition! :)
+Welcome to the **Saber-Metrics** wiki! This repository is ran by me (IBXCODECAT) from Saber Robotics (FIRST Robotics Team 2506) for use among our fellow teams. This repository was designed for 2022's game, **Rapid React**, but can easily be modified to fit any games' scouting needs. Feel free to use this project as a template or in any way you need and we we wish you well at competition! :)
 
 ## What this wiki contains
 
