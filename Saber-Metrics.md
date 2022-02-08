@@ -2,7 +2,7 @@
 
 ## Current Tech
 
-The Saber Robotics Telemetry Applications (Collectively named Saber-metrics) is a series of applications, databases, and tools used together to identify and monitor the success of robots competing in FIRST Robotics Competitions. We created several applications in Android Studio that are primarily used on Kindle Fire Tablets. These applications are:
+The Saber Robotics Telemetry Applications (Collectively named Saber-metrics) are a series of applications, databases, and tools used together to identify and monitor the success of robots competing in FIRST Robotics Competitions. We created several applications in Android Studio that are primarily used on Kindle Fire Tablets. These applications are:
 
 * Saber Metrics (PIT) - Gathering information about a team's robot that can easily be observed or discussed with others (Number of Wheels, Drive-train, etc).
 * Saber Metrics (Match) - Gathering information about a team's robot based solely on how they perform in their matches (points scored, objectives achieved etc).
