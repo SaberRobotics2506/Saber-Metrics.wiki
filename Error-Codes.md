@@ -11,5 +11,4 @@
 | `ERR: 08 [DATA_SENT_NO_FEEDBACK]`    | The data was sent to the server, however no confirmation feedback was sent    |
 | `ERR: 09 [DATA_REJECTED]`            | The data was sent to the server, however the server has returned an exception |
 | `ERR: 0A [TIMED_OUT]`                | It took too long to send data to the server                                   |
-| `ERR: 9B []`            | The data was sent to the server, however the server has returned an exception |
 
