@@ -1,11 +1,11 @@
-| Error Code                           | Cause                                                                     |
-| ------------------------------------ | ------------------------------------------------------------------------- |
+| Error Code                           | Cause                                                                       |
+| ------------------------------------ | --------------------------------------------------------------------------- |
 | `ERR: 0x00 [DATA_INVALID]`             | The data that has been entered does not pass data validation tests        |
 | `ERR: 0x01 [INTENT_REJECTED]`          | The data was not passed correctly with the activity's start Intent        |
 | `ERR: 0x02 [NULL_ADAPTER]`             | The application could not find the Bluetooth Adapter on your device       |
 | `ERR: 0x03 [PERMISSION_DENIED]`        | The application was denied permission to use Bluetooth                    |
 | `ERR: 0x04 [SERVER_INACCESSIBLE]`      | The application could not find the server because it is inaccessible      |
-| `ERR: 0x05 [SERVER_IN_DISCOVERY_MODE]` | The server can not accept data, its Bluetooth is in discovery mode       |
+| `ERR: 0x05 [SERVER_IN_DISCOVERY_MODE]` | The server can not accept data, its Bluetooth is in discovery mode        |
 | `ERR: 0x06 [UNEXPECTED_DISCONNECT]`    | The connection to the server has unexpectedly dropped or disconnected     |
 | `ERR: 0x07 [CONNECTION_RESET]`         | The Bluetooth connection has swapped targets while sending data           |
 | `ERR: 0x08 [DATA_SENT_NO_FEEDBACK]`    | The data was sent to the server, but no confirmation feedback was sent    |
