@@ -15,5 +15,5 @@
 | `ERR: 0x0C [DATA_BOUNDS_MIN_EXCEEDED]` | The server expected a data with larger bounds than what was provided      |
 | `ERR: 0x0D [SERVER_BLOCKED_DATABASE]`  | The server was unable to send the data provided to the database           |
 | `ERR: 0x0E [SERVER_OAUTH_FAILED]`      | The server was unable to send the data provided due to bad credentials    |
-| `ERR: 0x0F [SERVER_BLOCKED_DATABASE]`  | The server was unable to send data to the database                        |
+| `ERR: 0xDEADDEAD [MANUALLY_INITIATED]` | A manually initiated error for testing purposes                           |
 
