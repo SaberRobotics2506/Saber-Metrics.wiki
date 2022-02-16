@@ -7,6 +7,8 @@ The Saber Robotics Telemetry Applications (Collectively named Saber-metrics) are
 * Saber Metrics (PIT) - Gathering information about a team's robot that can easily be observed or discussed with others (Number of Wheels, Drive-train, etc).
 * Saber Metrics (Match) - Gathering information about a team's robot based solely on how they perform in their matches (points scored, objectives achieved etc).
 
+this repository contains the 2022 Rapid React Saber Metrics (Match) application
+
 ## Data Collection
 
 All of the data collected through Saber-Metrics is linked by team number and is compiled in SQL through "data-views" for easier interpretation of the data by humans. Additionally, all data submitted will be recorded in `*.smet` files on the device hosting the SQL server.
