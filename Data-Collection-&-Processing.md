@@ -5,7 +5,7 @@
 ## Data Processing
 
 ### Temporary Data Storage
-When you submit data in Saber-Metrics, it will be stored in a serializable Kotlin data object which will be converted into the JSON format and saved to the following directory on your Android device as a `*.scout` file:
+When you submit data in the Saber-Metrics app, it will be stored in a serializable Kotlin data object which will be converted into the JSON format and saved to the following directory on your Android device as a `*.scout` file:
 
 `/storage/emulated/0/Android/data/com.example.frc_scouting/files`
 
