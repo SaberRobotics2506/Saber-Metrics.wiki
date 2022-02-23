@@ -11,7 +11,7 @@ When you submit data in Saber-Metrics, it will be stored in a serializable Kotli
 
 The name of the file written will follow the pattern of `teamNumber-matchNumber.scout`, where `teamNumber` and `matchNumber` are the team and match number in the form submission. Using this naming schema, we can guarantee that there will be no duplicate data entries logged, and that corrected entries will automatically overwrite an existing *.scout file.
 
-After competitions, we normally will transfer these files from the scouting device to the computer running [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server).
+After competitions, we normally will manually transfer these files from our scouting devices to the computer running [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server).
 
 ### SQL Builder
 The [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) is responsible for parsing all `*.scout` files it can find within the current working directory and building a list of queries. Once the [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) has finished building it's queries, it will write them to a file named `sqlBuilderOutput.sql` which will automatically be ran against the database. You can run the [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) on Windows by running this [Windows Command File](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/run-py.cmd).
