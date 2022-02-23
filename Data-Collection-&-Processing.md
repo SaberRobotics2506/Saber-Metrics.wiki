@@ -15,3 +15,5 @@ After competitions, we normally will manually transfer these files from our scou
 
 ### SQL Builder
 The [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) is responsible for parsing all `*.scout` files it can find within the current working directory and building a list of queries. Once the [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) has finished building it's queries, it will write them to a file named `sqlBuilderOutput.sql` which will automatically be ran against the database. You can run the [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) on Windows by running this [Windows Command File](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/run-py.cmd).
+
+For more information on how the [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) works check out the comments in the [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) python script!
