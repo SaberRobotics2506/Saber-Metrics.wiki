@@ -21,4 +21,5 @@ The [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-bac
 INSERT INTO [Scouting 2022].[dbo].[MatchMaster1](Column0, Column1)VALUES(Data0, Data1) --Generated SQL Query
 ```
 Note: Each `*.scout` file will generate it's own query.
+
 For more information on how the [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) works check out the comments in the [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) python script!
