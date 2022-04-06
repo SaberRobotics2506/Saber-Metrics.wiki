@@ -2,6 +2,8 @@
 
 ## Data Collection
 
+Data is collected using the Saber-Metrics application which can be deployed to android devices for scouters to use.
+
 ## Data Processing
 
 ### Temporary Data Storage
