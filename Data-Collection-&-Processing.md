@@ -12,7 +12,18 @@ In order to access the team numbers that are in a specific match we need to scra
 
 ### Generating an API Key
 
+Once you have a myTBA account you will need to generate a 'read' API Key. This is how your script can authenticate and associate it'self with the API. We are generating a 'read' key because we are only scraping the API and not making any API calls. Once you have generated your API key make sure you keep it in a safe place and never upload it to version control.
+
 ### Safely storing your API key
+
+Your API key is how the API can authenticate and associate your application with you. Treat it like a password!
+
+- **NEVER** share your API key with anyone who is not authorized to use it.
+- **NEVER** use your API Key where it can be seen publicly
+- **NEVER** upload your API key to version control
+- **ALWAYS** use a solution like `.env` or `.gitignore` to verify your API Key is never made publicly available.
+
+**IF YOUR API KEY HAS BEEN STOLEN OR SHARED MAKE SURE TO REGENERATE YOUR KEY ASAP | YOU (THE DEVELOPER) WILL ALWAYS BE HELD RESPONSIBLE FOR ACTIONS TAKEN USING YOUR API KEY EVEN IF IT WASN'T YOU WHO TOOK THOSE ACTIONS**
 
 
 # Data Processing
