@@ -14,6 +14,10 @@ In order to access the team numbers that are in a specific match we need to scra
 
 Once you have a myTBA account you will need to generate a 'read' API Key. This is how your script can authenticate and associate it'self with the API. We are generating a 'read' key because we are only scraping the API and not making any API calls. Once you have generated your API key make sure you keep it in a safe place and never upload it to version control.
 
+### Choosing a language
+
+When fetching data from the TBA API, we are making a web request. The [Python](https://www.python.org/) language allows us to make these web requests easily without the headaches that come with using the [Node.JS](https://nodejs.org/en/) framework combined with vanilla JavaScript or Typescript. Although [Node.JS](https://nodejs.org/en/) would be the most logical framework to choose when making web requests, we are only making a total of three simple fetch requests so the extra features included in [Node.JS](https://nodejs.org/en/) are not needed.
+
 ### Safely storing your API key
 
 Your API key is how the API can authenticate and associate your application with you. Treat it like a password!
@@ -25,9 +29,26 @@ Your API key is how the API can authenticate and associate your application with
 
 **IF YOUR API KEY HAS BEEN STOLEN OR SHARED MAKE SURE TO REGENERATE YOUR KEY ASAP | YOU (THE DEVELOPER) WILL ALWAYS BE HELD RESPONSIBLE FOR ACTIONS TAKEN USING YOUR API KEY EVEN IF IT WASN'T YOU WHO TOOK THOSE ACTIONS**
 
-### Choosing a language
+In the case of [Saber Robotics](https://saberrobotics.org) we store our key in a file named `api-key.txt` in the current working directory (CWD) which is strictly ignored by our `.gitignore` so it will never be committed to this repository. We read our API key from the CWD using the following code:
 
-When fetching data from the TBA API, we are making a web request. The [Python](https://www.python.org/) language allows us to make these web requests easily without the headaches that come with using the [Node.JS](https://nodejs.org/en/) framework combined with vanilla JavaScript or Typescript. Although [Node.JS](https://nodejs.org/en/) would be the most logical framework to choose when making web requests, we are only making a total of three simple fetch requests so the extra features included in [Node.JS](https://nodejs.org/en/) are not needed.
+```python
+import os #Import the os module
+api_key = '' #Create an empty variable for our api key
+
+with open('api-key.txt') as filestream: #Load API_KEY from file
+    api_key = filestream.readlines() #Set our api_key to the contents of the file
+
+for key in api_key: #For each key in our api_key list... (there is only one)
+    api_key = key #Set our api_key to the extracted key
+```
+
+### Fetching data from the TBA API
+
+```python
+baseURL = 'http://www.thebluealliance.com/api/v3/' #The API we will be scraping
+header = {'X-TBA-Auth-Key':api_key} #Create our request header
+def getTBA(url): return requests.get(baseURL + url, headers=header).json()
+```
 
 # Data Processing
 
