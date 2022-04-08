@@ -25,6 +25,9 @@ Your API key is how the API can authenticate and associate your application with
 
 **IF YOUR API KEY HAS BEEN STOLEN OR SHARED MAKE SURE TO REGENERATE YOUR KEY ASAP | YOU (THE DEVELOPER) WILL ALWAYS BE HELD RESPONSIBLE FOR ACTIONS TAKEN USING YOUR API KEY EVEN IF IT WASN'T YOU WHO TOOK THOSE ACTIONS**
 
+### Choosing a language
+
+When fetching data from the TBA API, we are making a web request. The [Python](https://www.python.org/) language allows us to make these web requests easily without the headaches that come with using the [Node.JS](https://nodejs.org/en/) framework combined with vanilla JavaScript or Typescript. Although [Node.JS](https://nodejs.org/en/) would be the most logical framework to choose when making web requests, we are only making a total of three simple requests so the features included in [Node.JS](https://nodejs.org/en/) are just extra.
 
 # Data Processing
 
