@@ -61,7 +61,7 @@ The name of the file written will follow the pattern of `teamNumber-matchNumber.
 
 After competitions, we normally will manually transfer these files from our scouting devices to the computer with [Microsoft SQL Server](https://en.wikipedia.org/wiki/Microsoft_SQL_Server) installed.
 
-### SQL Builder
+## Building SQL Queries
 The [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) is responsible for parsing all `*.scout` files it can find within the current working directory and building a list of queries. Once the [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) has finished building it's queries, it will write them to a file named `sqlBuilderOutput.sql` which you will manually have to run against the database. You can run the [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) on Windows by running this [Windows Command File](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/run-py.cmd).
 
 **Example Query Output:**
