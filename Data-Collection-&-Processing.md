@@ -70,4 +70,4 @@ INSERT INTO [Scouting 2022].[dbo].[MatchMaster1](Column0, Column1)VALUES(Data0, 
 ```
 Note: Each `*.scout` file will generate it's own query.
 
-For more information on how the [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) works check out the comments in the [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) python script!
+For more information on how the [SQL Builder](https://github.com/SaberRobotics2506/Saber-Metrics/blob/098fe693a535d46055fb9a41ee1150ff09e59732/sql-backend/Automation/SQL%20Builder/sqlBuilder.py) works check out the comments in the [SQL Builder](https://github.com/SaberRobotics2506/Saber-Metrics/blob/098fe693a535d46055fb9a41ee1150ff09e59732/sql-backend/Automation/SQL%20Builder/sqlBuilder.py) python script!
