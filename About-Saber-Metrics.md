@@ -9,6 +9,9 @@ The Saber Robotics Telemetry Applications (Collectively named Saber-metrics) are
 
 this repository contains the 2022 Rapid React Saber Metrics (Match) application as well as some backend tools like the [SQL Builder](https://github.com/IBXCODECAT/Saber-Metrics/blob/indev/sql-backend/Automation/sqlBuilder.py) that we use to build our SQL queries.
 
+## Attribution
+Written by Nathan Schmitt
+
 ## Future Projects
 
 **Soon we will be developing an application to filter the JSON data that these applications log into an SQL database**
